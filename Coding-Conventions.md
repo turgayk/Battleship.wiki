@@ -10,7 +10,6 @@
 ## Using Abbreviations and Acronyms
 * DO NOT use abbreviations or contractions as part of identifier names.
 * DO NOT use any acronyms that are not widely accepted, and even if they are, only when necessary.
-* 
 
 ## Layout Conventions
 * Use the default Code Editor settings (smart indenting, four-character indents, tabs saved as spaces). For more information, see Options, Text Editor, C#, Formatting.
