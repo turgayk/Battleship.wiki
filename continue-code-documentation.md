@@ -23,4 +23,4 @@ C# Basics Quick Reference :
 * Select Case Statement
 * Function Structure
 * Class Structure
-Quick Access: https://msdn.microsoft.com/en-us/library/67ef8sbd.aspx
+* Tips: https://msdn.microsoft.com/en-us/library/67ef8sbd.aspx
