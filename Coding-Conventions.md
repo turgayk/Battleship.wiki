@@ -1,5 +1,17 @@
 # Coding Conventions
 
+## Word Choice
+* DO choose easily readable identifier names.
+* DO favor readability over brevity.
+* DO NOT use underscores, hyphens, or any other nonalphanumeric characters.
+* DO NOT use Hungarian notation.
+*  AVOID using identifiers that conflict with keywords of widely used programming languages.
+
+## Using Abbreviations and Acronyms
+* DO NOT use abbreviations or contractions as part of identifier names.
+* DO NOT use any acronyms that are not widely accepted, and even if they are, only when necessary.
+* 
+
 ## Layout Conventions
 * Use the default Code Editor settings (smart indenting, four-character indents, tabs saved as spaces). For more information, see Options, Text Editor, C#, Formatting.
 * Write only one statement per line.
